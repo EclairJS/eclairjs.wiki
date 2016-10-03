@@ -1,6 +1,6 @@
 Welcome to the central documentation for the **EclairJS** project, a wrapper for the Apache Spark programming model which exposes the Spark API to JavaScript.  **EclairJS** has a client component that runs on NodeJS and a server component that runs in the Apache Spark JVM.
 
-## Sectional Navigation
+## EclairJS Server
 
 **About EclairJS Server**
 - [Getting Started](server_Getting-Started-With-EclairJS-Nashorn)
