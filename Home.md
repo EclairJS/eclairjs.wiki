@@ -7,7 +7,7 @@ Welcome to the central documentation for the **EclairJS** project, a wrapper for
 - [Roadmap](https://github.com/EclairJS/eclairjs/wiki/Roadmap)
 
 **Installation & Usage**
-- [Build from Source - See README](https://github.com/EclairJS/eclairjs/server/readme.md)
+- [Build from Source - See README](https://github.com/EclairJS/eclairjs/blob/master/server/README.md)
 - [Running your EclairJS applications with your IBM BlueMix Analytics for Apache Spark instance.](server_BlueMix-Analytics-for-Apache-Spark)
 
 **Additional Documentation**
