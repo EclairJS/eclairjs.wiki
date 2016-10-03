@@ -36,7 +36,7 @@ The documentation for JavaScript API's is generated from the source code using [
 The list of what is yet to be implemented is [here](Server-implementation-scorecard)
 
 ## Architectural Design Proposals
-* [Module loader for lambda functions running on worker nodes](server-Module-loader-for-lambdas)
+* [Module loader for lambda functions running on worker nodes](Server-module-loading-with-require)
 
 ## Performance
 * [Current Performance](server-current-performance)
