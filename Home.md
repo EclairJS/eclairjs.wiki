@@ -1,16 +1,16 @@
-Welcome to the central documentation for the **EclairJS Nashorn** project, a wrapper for the Apache Spark programming model which exposes the Spark API to JavaScript.  **EclairJS Nashorn** is being developed in parallel with [EclairJS Node](https://github.com/EclairJS/eclairjs-node).   If you have not already done so, **please read through our [README](https://github.com/EclairJS/eclairjs-nashorn/)** on the main project page.
+Welcome to the central documentation for the **EclairJS** project, a wrapper for the Apache Spark programming model which exposes the Spark API to JavaScript.  **EclairJS** has a client component that runs on NodeJS and a server component that runs in the Apache Spark JVM.
 
 ## Sectional Navigation
 
-**About EclairJS Nashorn**
-- [Getting Started](Getting-Started-With-EclairJS-Nashorn)
-- [Roadmap](https://github.com/EclairJS/eclairjs-node/wiki/Roadmap)
+**About EclairJS Server**
+- [Getting Started](server_Getting-Started-With-EclairJS-Nashorn)
+- [Roadmap](https://github.com/EclairJS/eclairjs/wiki/Roadmap)
 
 **Installation & Usage**
-- [Build from Source - See README](https://github.com/EclairJS/eclairjs-nashorn/)
-- [Running your EclairJS applications with your IBM BlueMix Analytics for Apache Spark instance.](BlueMix-Analytics-for-Apache-Spark)
+- [Build from Source - See README](https://github.com/EclairJS/eclairjs/server/readme.md)
+- [Running your EclairJS applications with your IBM BlueMix Analytics for Apache Spark instance.](server_BlueMix-Analytics-for-Apache-Spark)
 
 **Additional Documentation**
 - [EclairJS Examples from Apache Spark](https://github.com/EclairJS/eclairjs-node/wiki/EclairJS-Spark-Examples)
-- [API Documentation](API-Documentation)
-- [Development](Development)
+- [API Documentation](server_API-Documentation)
+- [Development](server_Development)
