@@ -8,7 +8,7 @@ Welcome to the central documentation for the **EclairJS** project, a wrapper for
 
 **Installation & Usage**
 - [Build from Source - See README](https://github.com/EclairJS/eclairjs/blob/master/server/README.md)
-- [Running your EclairJS applications with your IBM BlueMix Analytics for Apache Spark instance.](server_BlueMix-Analytics-for-Apache-Spark)
+- [Running your EclairJS applications with your IBM BlueMix Analytics for Apache Spark instance.](BlueMix-Analytics-for-Apache-Spark)
 
 **Additional Documentation**
 - [EclairJS Examples from Apache Spark](https://github.com/EclairJS/eclairjs-node/wiki/EclairJS-Spark-Examples)
