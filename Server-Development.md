@@ -33,7 +33,7 @@ The documentation for JavaScript API's is generated from the source code using [
 1. When complete checkout master ````git checkout master````.
 
 ## Implementation Status
-The list of what is yet to be implemented is [here](Implementation-scorecard)
+The list of what is yet to be implemented is [here](Server-implementation-scorecard)
 
 ## Architectural Design Proposals
 * [Module loader for lambda functions running on worker nodes](server-Module-loader-for-lambdas)
