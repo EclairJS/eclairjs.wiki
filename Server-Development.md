@@ -20,7 +20,7 @@
 To enable EclaisJS logging add the ````-Dlog4j.configuration=file:"./src/main/resources/conf/log4j.prop"```` to you JVM arguments. 
 
 ## API Documentation
-The documentation for JavaScript API's is generated from the source code using [JSDoc](http://usejsdoc.org/). To generate and update the published [API documentation](https://eclairjs.github.io/eclairjs-nashorn/docs/jsdoc/):
+The documentation for JavaScript API's is generated from the source code using [JSDoc](http://usejsdoc.org/). To generate and update the published [API documentation](https://eclairjs.github.io/eclairjs/server/docs/jsdoc/):
 
 1. Check out the ````git checkout master```` branch
 1. ````cd server````
