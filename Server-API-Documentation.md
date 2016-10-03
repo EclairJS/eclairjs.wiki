@@ -1,3 +1,3 @@
-The [API Documentation](https://eclairjs.github.io/eclairjs/server/docs/jsdoc/index.html) for the **EclairJS Nashorn** project is what is currently implemented out of the [Apache Spark API](http://spark.apache.org/docs/latest/api/java/index.html) for Nashorn.  If something is implemented in the [Node API](https://eclairjs.github.io/eclairjs-node/docs/jsdoc/SparkContext.html) it also must be implemented in the Nashorn API.  
+The [API Documentation](https://eclairjs.github.io/eclairjs/server/docs/jsdoc/index.html) for the **EclairJS Server** is what is currently implemented out of the [Apache Spark API](http://spark.apache.org/docs/latest/api/java/index.html) for Nashorn.  
 
 This is a work-in-progress so please check back frequently for new implementations.  The JSDocs will be updated with each Milestone.
