@@ -1,7 +1,7 @@
 ## Run applications with your IBM BlueMix Analytics for Apache Spark instance
-You can bring your own EclairJS-nashorn JavaScript Apache Spark application and run it on the [IBM® Analytics for Apache Spark for Bluemix® service.](https://console.ng.bluemix.net/catalog/services/apache-spark/)
+You can bring your own EclairJS Server JavaScript Apache Spark application and run it on the [IBM® Analytics for Apache Spark for Bluemix® service.](https://console.ng.bluemix.net/catalog/services/apache-spark/)
 
-Running your own EclairJS-nashorn JavaScript Apache Spark application on the Analytics for Apache Spark service lets you take advantage of powerful on-demand processing in the cloud. And you can load your own data into an object store in Bluemix for fast, cost-effective access.
+Running your own EclairJS Server JavaScript Apache Spark application on the Analytics for Apache Spark service lets you take advantage of powerful on-demand processing in the cloud. And you can load your own data into an object store in Bluemix for fast, cost-effective access.
 
 ## Follow this procedure when your application JAR file is stable and no more testing is required. 
 
