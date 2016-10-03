@@ -3,7 +3,7 @@ Welcome to the central documentation for the **EclairJS** project, a wrapper for
 ## EclairJS Server
 
 **About EclairJS Server**
-- [Getting Started](server_Getting-Started-With-EclairJS-Nashorn)
+- [Getting Started](Getting-Started-With-EclairJS-Server)
 - [Roadmap](https://github.com/EclairJS/eclairjs/wiki/Roadmap)
 
 **Installation & Usage**
