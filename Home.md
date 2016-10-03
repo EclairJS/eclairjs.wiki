@@ -13,4 +13,4 @@ Welcome to the central documentation for the **EclairJS** project, a wrapper for
 **Additional Documentation**
 - [EclairJS Examples from Apache Spark](https://github.com/EclairJS/eclairjs/wiki/EclairJS-Spark-Examples)
 - [API Documentation](server_API-Documentation)
-- [Development](server_Development)
+- [Development](Server-Development)
