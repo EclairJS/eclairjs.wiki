@@ -37,6 +37,7 @@ The list of what is yet to be implemented is [here](Server-implementation-scorec
 
 ## Architectural Design Proposals
 * [Module loader for lambda functions running on worker nodes](Server-module-loading-with-require)
+* [Proposals for module loader for lambdas in the server](Proposals-for-module-loader-for-lambdas-in-the-server)
 
 ## Performance
 * [Current Performance](server-current-performance)
