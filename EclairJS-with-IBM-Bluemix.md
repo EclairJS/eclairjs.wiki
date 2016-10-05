@@ -1,0 +1,3 @@
+It is encouraged to create your **EclairJS Client** application as an [IBM Bluemix](https://console.ng.bluemix.net/) NodeJS application so it can be widely available.  There is an example of EclairJS running in a Jupyter Notebook under Bluemix at: [eclairjs.cloudet.xyz](http://eclairjs.cloudet.xyz).  
+
+There are future plans to have an IBM Bluemix service, but currently it is not available.  You can deploy the [Docker container to Bluemix](Using-the-Docker-Container#deploying-on-ibm-bluemix) for now.
