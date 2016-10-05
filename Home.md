@@ -3,9 +3,19 @@ Welcome to the central documentation for the **EclairJS** project, a wrapper for
 ## EclairJS Client
 **About EclairJS Client**
 - [Getting Started](Getting-Started-With-EclairJS-Client)
+- [In-Depth Look](In-Depth-Look)
 
 **Installation & Usage**
 - [Using the Docker Container](Using-the-Docker-Container)
+- [Build and Package](Build-and-Package) 
+
+**Development**
+- [Development](Development)
+- [API Documentation](Client-API-Documentation
+- [Debugging EclairJS Client](Debugging-EclairJS-Client)
+
+**Additional Documentation**
+- [Using EclairJS with IBM Bluemix](EclairJS-with-IBM-Bluemix)
 
 ## EclairJS Server
 
