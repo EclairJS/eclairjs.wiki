@@ -8,6 +8,7 @@ Welcome to the central documentation for the **EclairJS** project, a wrapper for
 **Installation & Usage**
 - [Using the Docker Container](Using-the-Docker-Container)
 - [Build and Package](Build-and-Package) 
+- [Developing With EclairJS Client](Developing-With-EclairJS-Client)
 
 **Development**
 - [Development](Client-Development)
