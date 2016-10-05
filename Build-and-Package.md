@@ -1,4 +1,4 @@
-In order for EclairJS Node to talk to Apache Spark, it needs a instance of Apache Toree running and Toree must be able to connect to your Spark master.
+In order for EclairJS Client to talk to Apache Spark, it needs a instance of Apache Toree running and Toree must be able to connect to your Spark master.
 
 **Prerequisites**
 - Java 8 update 70 or higher
@@ -18,7 +18,7 @@ In order for EclairJS Node to talk to Apache Spark, it needs a instance of Apach
   ```
 4. Download the [EclairJS Nashorn](https://github.com/EclairJS/eclairjs-nashorn) JAR file from Maven (http://repo2.maven.org/maven2/org/eclairjs/eclairjs-nashorn/${ECLAIRJS_VERSION}/eclairjs-nashorn-${ECLAIRJS_VERSION}-jar-with-dependencies.jar) (replace `${ECLAIRJS_VERSION}` with the version you are using)
 
-5. Download [kernel.json](https://raw.githubusercontent.com/EclairJS/eclairjs-node/master/kernel.json) and replace the following:
+5. Download [kernel.json](https://raw.githubusercontent.com/EclairJS/eclairjs/master/kernel.json) and replace the following:
   - `/usr/local/share/jupyter/kernels/apache_toree_scala/bin/run.sh` with the location of your installed Apache Toree (`/usr/local/lib/python2.7/site-packages/toree/bin/run.sh` for example on OSX, see the Location in step 3)
   - `"SPARK_HOME"` should point to the extracted Apache Spark directory (`spark-1.6.0-bin-hadoop2.6`)
   - `/opt/nashorn/lib/eclairjs.jar` should point at the JAR file downloaded in step 4.
@@ -36,9 +36,9 @@ In order for EclairJS Node to talk to Apache Spark, it needs a instance of Apach
  jupyter notebook --no-browser
  ```
 
-8. Test EclairJS Node
+8. Test EclairJS Client
 
-  To make sure everything is working, create a simple EclairJS Node example.
+  To make sure everything is working, create a simple EclairJS Client example.
 
   Create a file called `package.json`:
 
