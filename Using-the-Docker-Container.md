@@ -15,11 +15,13 @@ docker run -p 8888:8888 eclairjs/minimal-gateway
 
 This will download the pre-built Docker image and start the kernel gateway server. _Please note that since this is a pre-built image it may not include everything that is in development on github._
 
-To run the rddtop10 against a local docker image:
+To run the Word Count example against a local docker image:
 ```bash
 export JUPYTER_HOST=??.??.??.?? (your docker ip)
 export JUPYTER_PORT=8888
-node examples/rddtop10.js /tmp/dream.txt
+git clone git@github.com:EclairJS/eclairjs.git
+npm install
+node --harmony examples/wordcount/wordcount.js ./data/dream.txt
 ```
 
 If you wish run something which accesses data other than the eclairjs example data, you need pass the appropriate docker parameters to allow the docker container access to your data. 
