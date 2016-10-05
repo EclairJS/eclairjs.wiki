@@ -10,8 +10,8 @@ Welcome to the central documentation for the **EclairJS** project, a wrapper for
 - [Build and Package](Build-and-Package) 
 
 **Development**
-- [Development](Development)
-- [API Documentation](Client-API-Documentation
+- [Development](Client-Development)
+- [API Documentation](Client-API-Documentation)
 - [Debugging EclairJS Client](Debugging-EclairJS-Client)
 
 **Additional Documentation**
