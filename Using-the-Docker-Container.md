@@ -20,6 +20,7 @@ To run the Word Count example against a local docker image:
 export JUPYTER_HOST=??.??.??.?? (your docker ip)
 export JUPYTER_PORT=8888
 git clone git@github.com:EclairJS/eclairjs.git
+cd eclairjs/
 npm install
 node --harmony examples/wordcount/wordcount.js ./data/dream.txt
 ```
@@ -78,6 +79,7 @@ Now we can run a EclairJS example:
 ```bash
 export JUPYTER_HOST=<your.ip.address>
 git clone git@github.com:EclairJS/eclairjs.git
+cd eclairjs/
 npm install
 node --harmony examples/wordcount/wordcount.js ./data/dream.txt
 ```
