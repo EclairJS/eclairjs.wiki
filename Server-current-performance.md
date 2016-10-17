@@ -1,11 +1,19 @@
 ## RDD Lambda transform performance JavaScript, Java, Python.
 
+![RDD Lambda Performance](images/rdd_lambda_performance.png)
+
+| Dataset size (bytes)  | JavaScript    | Java | Python |
+| ------------- | ------------- | ----- | ------ |
+| 2580392  | 691 ms  | 671 ms | 8486 ms |
+| 620204630 | 33531 ms  | 10405 ms | 73394 ms |
+
 ### Dataset used
 To compare the performance of EclairJS to Java and Python we used the two versions of movie rating data (rating.csv) a large dataset and a small dataset. The files were obtained from http://files.grouplens.org/datasets/movielens/ml-latest-small.zip and http://files.grouplens.org/datasets/movielens/ml-latest.zip. 
 
 ### Environment
 * Spark 2.0 (local[*])
 * OSX 10.12, 2.8 GHz Intel Core i7, 16 GB 1600 MHz DDR3
+* Java version 1.8.0_101
 
 ### log4j configuration used for testing
 ````
@@ -160,18 +168,4 @@ if (typeof sparkContext === 'undefined')  {
 ````
 To submit the application we used ````eclairjs.sh````
 
-### Results
 
-![RDD Lambda Performance](images/rdd_lambda_performance.png)
-
-| Dataset size (bytes)  | JavaScript    | Java | Python |
-| ------------- | ------------- | ----- | ------ |
-| 2580392  | 691 ms  | 671 ms | 8486 ms |
-| 620204630 | 33531 ms  | 10405 ms | 73394 ms |
-
-## March 4,2016
-### spark_pi
-Running 400000 iterations of spark_pi (10 partitions, local mode)
-* MacOS - 56s
-* IBM Spark JDK - 55s
-* open idk  12:00 m
