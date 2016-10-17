@@ -162,7 +162,7 @@ To submit the application we used ````eclairjs.sh````
 
 ### Results
 
-![xxx](images/rdd_lamda_performance.png)
+![RDD Lambda Performance](images/rdd_lambda_performance.png)
 
 | Dataset size (bytes)  | JavaScript    | Java | Python |
 | ------------- | ------------- | ----- | ------ |
