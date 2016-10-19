@@ -16,6 +16,8 @@ In order for EclairJS Client to talk to Apache Spark, it needs a instance of Apa
   ...
   Location: /usr/local/lib/python2.7/site-packages
   ```
+Note: For Spark 2.0, there are currently no pre-built Toree packages.  You will need to git clone the [Toree master](https://github.com/apache/incubator-toree) and compile it manually.
+
 4. Download the [EclairJS Nashorn](https://github.com/EclairJS/eclairjs-nashorn) JAR file from Maven (http://repo2.maven.org/maven2/org/eclairjs/eclairjs-nashorn/${ECLAIRJS_VERSION}/eclairjs-nashorn-${ECLAIRJS_VERSION}-jar-with-dependencies.jar) (replace `${ECLAIRJS_VERSION}` with the version you are using)
 
 5. Download [kernel.json](https://raw.githubusercontent.com/EclairJS/eclairjs/master/kernel.json) and replace the following:
