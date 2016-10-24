@@ -9,8 +9,8 @@ The docker container provides you with the following:
 
 **EclairJS** can be run in a docker container using Docker 1.8+. You can download a [Docker image](https://hub.docker.com/r/eclairjs/minimal-gateway/) from [DockerHub](https://hub.docker.com/) (the docker image on docker hub is eclairjs/minimal-gateway) by running:
 ```bash
-docker pull eclairjs/minimal-gateway
-docker run -p 8888:8888 eclairjs/minimal-gateway
+docker pull eclairjs/minimal-gateway:0.8
+docker run -p 8888:8888 eclairjs/minimal-gateway:0.8
 ```
 
 This will download the pre-built Docker image and start the kernel gateway server. _Please note that since this is a pre-built image it may not include everything that is in development on github._
