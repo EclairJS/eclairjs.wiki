@@ -33,7 +33,7 @@ You can also access the Notebook GUI by:
 
 In addition you can use **EclairJS Node** with the pre-built Docker image:
 ```bash
-git clone git@github.com:EclairJS/eclairjs.git
+git clone https://github.com/EclairJS/eclairjs.git
 npm install
 node --harmony examples/wordcount/wordcount.js ./data/dream.txt
 ```
