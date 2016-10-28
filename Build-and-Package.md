@@ -5,7 +5,7 @@ In order for EclairJS Client to talk to Apache Spark, it needs a instance of Apa
 
 **Instructions**
 
-1. Download [Apache Spark](https://spark.apache.org/downloads.html) built with Hadoop 2.6 and extract it from the archive.
+1. Download [Apache Spark 2.0.0](https://spark.apache.org/downloads.html) built with Hadoop 2.7 and extract it from the archive.
 
 2. Install [Jupyter](http://jupyter.org) (`pip install jupyter` for example) and the Jupyter Kernel Gateway (`pip install jupyter-kernel-gateway`)
 
