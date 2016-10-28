@@ -5,12 +5,13 @@ This short guide should serve to get you up and running with **EclairJS Client**
 
 ## Running the EclairJS Client example(s)
 
-Once you have an **EclairJS** environment setup, start in the directory where you cloned the **EclairJS Client** project into or in the Docker Container under _&lt;path_to_eclair-node_root&gt; ONCE WE FINALIZE_.
-
+Once you have an **EclairJS** environment setup, start in the directory where you cloned the **EclairJS** project.
 ```bash
-node install express
-cd examples/wordcount
-node --harmony index.js
+cd examples
+npm install
+
+#can remove --docker if not running your own server.
+./run.sh --docker ml/generalizedlinearregression.js
 ```
 
 Then point your browser to [`http://localhost:3000/`](http://localhost:3000/)
