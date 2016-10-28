@@ -13,5 +13,3 @@ npm install
 #can remove --docker if not running your own server.
 ./run.sh --docker ml/generalizedlinearregression.js
 ```
-
-Then point your browser to [`http://localhost:3000/`](http://localhost:3000/)
