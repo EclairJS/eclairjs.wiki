@@ -10,6 +10,6 @@ Once you have an **EclairJS** environment setup, start in the directory where yo
 cd examples
 npm install
 
-#can remove --docker if not running your own server.
+#remove --docker if not running your own server.
 ./run.sh --docker ml/generalizedlinearregression.js
 ```
