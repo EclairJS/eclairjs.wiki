@@ -15,7 +15,7 @@ In order for EclairJS Client to talk to Apache Spark, it needs a instance of Apa
   $ cd incubator-toree
   $ make dist
   ```
-  This will create a dist directory containing dist/toree/bin/run.sh
+  This will create a `dist` directory containing `dist/toree/bin/run.sh`
 
 4. Download the [EclairJS Server](https://github.com/EclairJS/eclairjs/tree/master/server) JAR file from Maven (http://repo2.maven.org/maven2/org/eclairjs/eclairjs-nashorn/${ECLAIRJS_VERSION}/eclairjs-nashorn-${ECLAIRJS_VERSION}-jar-with-dependencies.jar) (replace `${ECLAIRJS_VERSION}` with the version you are using)
 
