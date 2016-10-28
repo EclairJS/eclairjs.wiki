@@ -30,14 +30,6 @@ You can also access the Notebook GUI by:
 * Pointing a browser to {docker ip}:8888
 * Create a new notebook by selected ```New``` -> ```Spark 2.0.0 (EclairJS)```
 
-In addition you can use **EclairJS Client** without the pre-built Docker image:
-```bash
-git clone https://github.com/EclairJS/eclairjs.git
-cd eclairjs/examples
-npm install
-node --harmony examples/wordcount/wordcount.js
-```
-
 # Deploying on IBM Bluemix
 You can use the Docker image to deploy Spark/EclairJS to IBM Bluemix.  This will provide a single node version of Spark 2.0.0 with the necessary EclairJS addons.
 
