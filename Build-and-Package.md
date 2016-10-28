@@ -9,20 +9,18 @@ In order for EclairJS Client to talk to Apache Spark, it needs a instance of Apa
 
 2. Install [Jupyter](http://jupyter.org) (`pip install jupyter` for example) and the Jupyter Kernel Gateway (`pip install jupyter-kernel-gateway`)
 
-3. Install [Apache Toree](https://toree.incubator.apache.org) (`pip install toree===0.1.0.dev8` for example)
-  - Be sure to note down where Apache Toree was installed:
+3. Download and build [Apache Toree](https://toree.incubator.apache.org)
   ```bash
-  $ pip show toree
-  ...
-  Location: /usr/local/lib/python2.7/site-packages
+  $ git clone https://github.com/apache/incubator-toree
+  $ cd incubator-toree
+  $ make dist
   ```
-Note: For Spark 2.0, there are currently no pre-built Toree packages.  You will need to git clone the [Toree master](https://github.com/apache/incubator-toree) and compile it manually.
 
-4. Download the [EclairJS Nashorn](https://github.com/EclairJS/eclairjs-nashorn) JAR file from Maven (http://repo2.maven.org/maven2/org/eclairjs/eclairjs-nashorn/${ECLAIRJS_VERSION}/eclairjs-nashorn-${ECLAIRJS_VERSION}-jar-with-dependencies.jar) (replace `${ECLAIRJS_VERSION}` with the version you are using)
+4. Download the [EclairJS Server](https://github.com/EclairJS/eclairjs/tree/master/server) JAR file from Maven (http://repo2.maven.org/maven2/org/eclairjs/eclairjs-nashorn/${ECLAIRJS_VERSION}/eclairjs-nashorn-${ECLAIRJS_VERSION}-jar-with-dependencies.jar) (replace `${ECLAIRJS_VERSION}` with the version you are using)
 
 5. Download [kernel.json](https://raw.githubusercontent.com/EclairJS/eclairjs/master/kernel.json) and replace the following:
-  - `/usr/local/share/jupyter/kernels/apache_toree_scala/bin/run.sh` with the location of your installed Apache Toree (`/usr/local/lib/python2.7/site-packages/toree/bin/run.sh` for example on OSX, see the Location in step 3)
-  - `"SPARK_HOME"` should point to the extracted Apache Spark directory (`spark-1.6.0-bin-hadoop2.6`)
+  - `/usr/local/share/jupyter/kernels/apache_toree_scala/bin/run.sh` with the location of your installed Apache Toree (`/usr/local/incubator-toree/dist/toree/bin/run.sh` for example on OSX, see the Location in step 3)
+  - `"SPARK_HOME"` should point to the extracted Apache Spark directory (`spark-2.0.0-bin-hadoop2.7`)
   - `/opt/nashorn/lib/eclairjs.jar` should point at the JAR file downloaded in step 4.
 
 6. Figure out your Jupyter data directory by running:
