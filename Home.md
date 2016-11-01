@@ -13,7 +13,7 @@ Welcome to the central documentation for the **EclairJS** project, a wrapper for
 - [Developing With EclairJS Client](Developing-With-EclairJS-Client)
 - [API Documentation](Client-API-Documentation)
 - [Debugging EclairJS Client](Debugging-EclairJS-Client)
-- [Developing EclairJS Client](Client-Development)
+- [Developing for EclairJS Client](Client-Development)
 
 **Additional Documentation**
 - [Using EclairJS with IBM Bluemix](EclairJS-with-IBM-Bluemix)
@@ -31,4 +31,4 @@ Welcome to the central documentation for the **EclairJS** project, a wrapper for
 **Additional Documentation**
 - [EclairJS Examples from Apache Spark](https://github.com/EclairJS/eclairjs/wiki/EclairJS-Spark-Examples)
 - [API Documentation](Server-API-Documentation)
-- [Development](Server-Development)
+- [Developing for EclairJS Server](Server-Development)
