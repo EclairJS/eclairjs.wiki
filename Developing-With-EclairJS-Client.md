@@ -26,13 +26,15 @@ The `eclairjs` object provides the Apache Spark API (such as SparkContext).
 In version `0.7` EclairJS now allows multiple Spark jobs to be run concurrently, which required a change in the API.  Before you could just require the EclairJS module with:
 
 ```node
+// old way
 var eclairjs = require('eclairjs');
 
 var sc = new eclairjs.SparkContext("local[*]", "Simple Spark Program");
 ```
-And in `0.7` you now have to create a new instance of EclairJS from the required module:
+And as of `0.7` you now have to create a new instance of EclairJS from the required module:
 
 ```node
+// new way
 var eclairjs = require('eclairjs');
 
 var spark = new eclairjs();
@@ -41,13 +43,13 @@ var sc = new spark.SparkContext("local[*]", "Simple Spark Program");
 ```
 
 ## Method Calls
-Methods that return single Spark objects will immediately return their result.  For `parallelize`  the RDD object is returned directly.
+Methods that return single Spark objects will immediately return their result.  For `parallelize` the RDD object is returned directly.
 
 ```node
 var rdd = sc.parallelize([1.10, 2.2, 3.3, 4.4]);
 ```
 
-If it returns an array of Spark objects (such as `RDD.randomSplit`) or if it returns a native JavaScript object (like `collect`) will return a `Promise`.  
+If a method is an action that returns an array of Spark objects (such as `RDD.randomSplit`) or if the method returns a native JavaScript object (like `collect`), it will return a `Promise`.  
 
 ```node
 rdd.collect().then(function(results) {
@@ -57,7 +59,7 @@ rdd.collect().then(function(results) {
 });
 ```
 
-This is done because these calls can take a while to return a result and Node.js does not like having its execution blocked.
+This is done because these calls can take a while to execute and Node.js does not like having its execution blocked.
 
 ## Stopping the SparkContext
 It is important to stop the `SparkContext` when your application is done. The same applies to `StreamingContext`.
