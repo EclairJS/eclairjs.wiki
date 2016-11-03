@@ -23,12 +23,14 @@ For example, in `RDD.mapToPair`, to generate a `Pair` we need to create a `Tuple
 ```javascript
 var eclairjs = require('eclairjs');
 
+var spark = new eclairjs();
+
 ...
 
 var pairRDD = rdd.mapToPair(function(word, Tuple) {
   return new Tuple2(word.toLowerCase(), 1);
-}, [eclairjs.Tuple2]); 
+}, [spark.Tuple2]); 
 ```
 
-This is done for performance reasons.
+This is done for performance reasons - instead of sending over all Spark classes to be loaded in the workers, we can only send what is needed, reducing the amount of data transferred and the amount of data loaded into memory.
 
