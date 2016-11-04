@@ -26,27 +26,18 @@ doubleddata.collect().then(function(results) {
 });
 ```
 
-The `eclairjs` object provides the Apache Spark API (such as SparkContext).
-
-## Creating a new Spark Context
-In version `0.7` EclairJS now allows multiple Spark jobs to be run concurrently, which required a change in the API.  Before you could just require the EclairJS module with:
+## Using the EclairJS module
+The EclairJS class is returned when you require the `eclairjs` module.  Creating a new instance of that class will create a standalone Apache Spark sessions which exposes the Apache Spark API.
 
 ```node
-// old way
-var eclairjs = require('eclairjs');
-
-var sc = new eclairjs.SparkContext("local[*]", "Simple Spark Program");
-```
-And as of `0.7` you now have to create a new instance of EclairJS from the required module:
-
-```node
-// new way
 var eclairjs = require('eclairjs');
 
 var spark = new eclairjs();
 
 var sc = new spark.SparkContext("local[*]", "Simple Spark Program");
 ```
+
+EclairJS allows multiple Spark jobs to be run concurrently in one Node.js process - simply create multiple instances of the `eclairjs` class.
 
 ## Method Calls
 Methods that return single Spark objects will immediately return their result.  For `parallelize` the DataSet object is returned directly.
