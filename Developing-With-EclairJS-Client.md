@@ -1,6 +1,6 @@
 EclairJS Client provides the [Apache Spark API](https://spark.apache.org/documentation.html) with some minor differences.  Its a work in progress so please check our [API docs](https://eclairjs.github.io/eclairjs/client/docs/jsdoc/module-eclairjs.SparkContext.html) to see which APIs are currently implemented.
 
-Lets look at the following example of a simple Apache Spark program where we parallelize an array of numbers and then collect them.
+Lets look at the following example of a simple Apache Spark program where we parallelize an array of numbers, double the vales and then collect them.
 
 ```node
 var eclairjs = require('eclairjs');
@@ -9,9 +9,15 @@ var spark = new eclairjs();
 
 var sc = new spark.SparkContext("local[*]", "Simple Spark Program");
 
-var rdd = sc.parallelize([1.10, 2.2, 3.3, 4.4]);
+// load in some data
+var data = sc.parallelize([1.10, 2.2, 3.3, 4.4]);
 
-rdd.collect().then(function(results) {
+// double the values using the map operator
+var doubleddata = data.map(function(num) {
+  return num * 2;
+});
+
+doubleddata.collect().then(function(results) {
   console.log("results: ", results);
   sc.stop();
 }).catch(function(err) {
@@ -43,16 +49,16 @@ var sc = new spark.SparkContext("local[*]", "Simple Spark Program");
 ```
 
 ## Method Calls
-Methods that return single Spark objects will immediately return their result.  For `parallelize` the RDD object is returned directly.
+Methods that return single Spark objects will immediately return their result.  For `parallelize` the DataSet object is returned directly.
 
 ```node
-var rdd = sc.parallelize([1.10, 2.2, 3.3, 4.4]);
+var data = sc.parallelize([1.10, 2.2, 3.3, 4.4]);
 ```
 
 If a method is an action that returns an array of Spark objects (such as `RDD.randomSplit`) or if the method returns a native JavaScript object (like `collect`), it will return a `Promise`.  
 
 ```node
-rdd.collect().then(function(results) {
+doubleddata.collect().then(function(results) {
    ...
 }).catch(function(err) {
    ...
@@ -61,6 +67,18 @@ rdd.collect().then(function(results) {
 
 This is done because these calls can take a while to execute and Node.js does not like having its execution blocked.
 
+## Anonymous Functions
+Many Spark operators take in an anonymous (also often called Lambda or UDFs) function as an argument, such as the `map` operator:
+
+```node
+// double the values using the map operator
+var doubleddata = data.map(function(num) {
+  return num * 2;
+})
+```
+
+The anonymous function gets applied to the data stored in Spark, which means it is evaluated in Spark in the worker processes and not in Node.js.  Because of this, anonymous functions cannot reference variables or classes defined outside of it, and currently they must be pure Javascript - no Node.js features are supported (like requires).  EclairJS allows binding of classes and values to anonymous functions and is described in a [separate page about anonymous functions](Working-With-Lambda-Functions).
+
 ## Stopping the SparkContext
 It is important to stop the `SparkContext` when your application is done. The same applies to `StreamingContext`.
 
@@ -68,7 +86,6 @@ It is important to stop the `SparkContext` when your application is done. The sa
 rdd7.take(10).then(function(val) {
   ...
   sc.stop();
-
 }).catch(function(err) {
   ...
   sc.stop();
@@ -94,10 +111,7 @@ function stop(e) {
 
 process.on('SIGTERM', stop);
 process.on('SIGINT', stop);
-```
- 
-## Lambda Functions
-We have a [separate page about Lambda functions](Working-With-Lambda-Functions). 
+``` 
 
 ## Error Handling and Debugging
 We have a [separate page devoted to debugging](Debugging-EclairJS-Client)
