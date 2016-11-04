@@ -22,7 +22,7 @@ In order for EclairJS Client to talk to Apache Spark, it needs a instance of Apa
 5. Download [kernel.json](https://raw.githubusercontent.com/EclairJS/eclairjs/master/kernel.json) and replace the following:
   - `/usr/local/share/jupyter/kernels/apache_toree_scala/bin/run.sh` with the location of your installed Apache Toree (`/usr/local/incubator-toree/dist/toree/bin/run.sh` for example on OSX, see the Location in step 3)
   - `"SPARK_HOME"` should point to the extracted Apache Spark directory (`spark-2.0.0-bin-hadoop2.7`)
-  - `/opt/nashorn/lib/eclairjs.jar` should point at the JAR file downloaded in step 4.
+  - `/opt/nashorn/lib/eclairjs.jar` should point at the JAR file downloaded in step 4.  If you run into memory issues (such as out of memory errors), you can up the memory limit in the `kernel.json` file by adding `--driver-memory 8g` to `SPARK_OPT` 
 
 6. Figure out your Jupyter data directory by running:
   ```bash
