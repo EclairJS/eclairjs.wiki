@@ -1,6 +1,6 @@
 EclairJS Client provides the [Apache Spark API](https://spark.apache.org/documentation.html) with some minor differences.  Its a work in progress so please check our [API docs](https://eclairjs.github.io/eclairjs/client/docs/jsdoc/module-eclairjs.SparkContext.html) to see which APIs are currently implemented.
 
-Lets look at the following example of a simple Apache Spark program where we parallelize an array of numbers, double the vales and then collect them.
+Lets look at the following example of a simple Apache Spark program where we parallelize an array of numbers, double the values and then collect them.
 
 ```node
 var eclairjs = require('eclairjs');
