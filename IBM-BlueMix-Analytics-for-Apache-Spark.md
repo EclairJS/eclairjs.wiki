@@ -31,7 +31,7 @@ Running your own EclairJS Server JavaScript Apache Spark application on the Anal
 ````
 bin/eclairjs-bluemix-spark-submit.sh /
 --vcap ./vcap.json --deploy-mode cluster /
---files /Users/billreed/eclairjs_dev/eclairjs-nashorn/examples/test.js /
+--files /Users/billreed/eclairjs_dev/eclairjs/server/examples/test.js /
 --master https://spark.bluemix.net  file://test.js
 ````
 The generated log file lists the steps taken by the IBM BlueMix ````spark-submit.sh```` script are located in the folder where you run the script. ````eclairjs-bluemix-spark-submit.sh```` is a convince script that uses IBM BlueMix ````spark-submit.sh```` for submitting Spark Jobs to the IBM BlueMix Spark service. For more details about [using spark-submit.](https://console.ng.bluemix.net/docs/services/AnalyticsforApacheSpark/index-gentopic3.html#using_spark-submit)
@@ -56,6 +56,7 @@ sc.setHadoopConfiguration("fs.swift.service.softlayer.tenant", "productId"); // 
 sc.setHadoopConfiguration("fs.swift.service.softlayer.username", "user_id"); // userId
 sc.setHadoopConfiguration("fs.swift.service.softlayer.password", "secret"); // password
 sc.setHadoopConfiguration("fs.swift.service.softlayer.apikey", "secret"); // password
+sc.setHadoopConfiguration("fs.swift.service.softlayer.region", "dallas");
 // Use the swift:// protocol when accessing your files
 replace container with your storage container name and object with your file object name.
 var rdd = sc.textFile("swift://container.softlayer/object"). 
