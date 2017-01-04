@@ -13,6 +13,7 @@ In order for EclairJS Client to talk to Apache Spark, it needs a instance of Apa
   ```bash
   $ git clone https://github.com/apache/incubator-toree
   $ cd incubator-toree
+  $ git checkout e8ecd0623c65ad104045b1797fb27f69b8dfc23f
   $ make dist
   ```
   This will create a `dist` directory containing `dist/toree/bin/run.sh`
@@ -93,4 +94,3 @@ In order for EclairJS Client to talk to Apache Spark, it needs a instance of Apa
   ```bash
   $ npm run integration-test
   ```
-
