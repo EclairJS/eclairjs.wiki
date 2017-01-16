@@ -38,6 +38,11 @@ In order for EclairJS Client to talk to Apache Spark, it needs a instance of Apa
  jupyter notebook --no-browser
  ```
 
+  If you get an error similar to `'_xsrf' argument missing from POST`, you can work around it for now (this will be fixed in 0.11) by using:
+  ```bash
+  jupyter notebook --no-browser --NotebookApp.token='' --NotebookApp.disable_check_xsrf=True
+  ```
+
 8. Test EclairJS Client
 
   To make sure everything is working, create a simple EclairJS Client example.
