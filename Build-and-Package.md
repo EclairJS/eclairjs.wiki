@@ -15,6 +15,7 @@ In order for EclairJS Client to talk to Apache Spark, it needs a instance of Apa
   $ cd incubator-toree
   $ git checkout e8ecd0623c65ad104045b1797fb27f69b8dfc23f
   $ make dist
+  $ make sbt-publishM2
   ```
   This will create a `dist` directory containing `dist/toree/bin/run.sh`
 
